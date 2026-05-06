@@ -1,0 +1,199 @@
+body {
+    display: flex;
+    justify-content: center;
+
+    background-image: url('../img/godofwar.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 5000px;
+}
+
+
+
+.container {
+    width: 1600px;
+    height: 1000px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+header {
+    width: 100%;
+    /*Largura*/
+    height: 100px;
+    /*Altura*/
+    background-color: #008B8B;
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    position: absolute;
+    top: 10px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+header:hover{
+    background-color: #063636;
+    background-image: url("../img/godofwar.jpg");
+    background-size: 100% 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+nav {
+    width: 96%;
+    height: 50px;
+    background-color: #20B2AA;
+    text-align: center;
+    position: absolute;
+    top: 120px;
+    left: 2%;
+    right: 2%;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    display: inline;
+}
+
+li a {
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+section {
+    width: 70%;
+    height: 500px;
+    background-color: #48D1CC;
+    text-align: center;
+    position: absolute;
+    top: 200px;
+    left: 1%;
+}
+
+section:hover {
+    width: 70%;
+    height: 500px;
+    background-color: #48D1CC;
+    text-align: center;
+    position: absolute;
+    top: 200px;
+    left: 1%;
+}
+
+article {
+    width: 96%;
+    height: 320px;
+    background-color: #20B2AA;
+    text-align: center;
+    position: absolute;
+    top: 150px;
+    left: 2%;
+    border-radius: 25px 5px 25px 5px;
+}
+
+.classe1 {
+    background-color: #a9f5e0;
+    width: 200px;
+    height: 180px;
+    position: relative;
+    margin: 20px;
+    display: inline-block;
+}
+
+.classe1:hover {
+    background-color: #f51010;
+    width: 210px;
+    height: 190px;
+    position: relative;
+    margin: 15px;
+    display: inline-block;
+}
+
+aside {
+    width: 27%;
+    height: 500px;
+    background-color: #40E0D0;
+    text-align: center;
+    position: absolute;
+    top: 200px;
+    right: 1%;
+
+}
+
+footer {
+    width: 100%;
+    height: 200px;
+    background-color: #008080;
+    text-align: center;
+    position: absolute;
+    top: 750px;
+    left: 0px;
+}
+
+figure {
+    width: 100%;
+    height: 100px;
+    background-color: #008080;
+    background-image: url("../img/godofwar.jpg");
+    background-size: 100% 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 10px;
+    left: -40px;
+    right: 0px;
+}
+
+#imagem2 {
+    width: 100%;
+    height: 100px;
+    background-color: #008080;
+    background-image: url("/img/reddeadredemption.jpg");
+    background-size: 100% 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 120px;
+    left: -40px;
+    right: 0px;
+}
+
+#imagem3 {
+    width: 100%;
+    height: 100px;
+    background-color: #008080;
+    background-image: url("/img/residentevil.jpg");
+    background-size: 100% 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 230px;
+    left: -40px;
+    right: 0px;
+}
+
+#imagem4 {
+    width: 100%;
+    height: 100px;
+    background-color: #008080;
+    background-image: url("/img/Outer-Wilds.jpg");
+    background-size: 100% 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 340px;
+    left: -40px;
+    right: 0px;
+}
